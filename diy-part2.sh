@@ -12,6 +12,7 @@
 ## git clone https://github.com/esirplayground/luci-app-poweroff.git package/luci-app-poweroff
 ## git clone https://github.com/sirpdboy/luci-app-ddns-go.git package/ddns-go
 ## git clone https://github.com/sirpdboy/luci-app-advanced.git package/luci-app-advanced
+git clone https://github.com/wzdddyy/luci-app-ghboost.git package/ghboost
 #echo "# Put your custom commands here that should be executed once
 # the system init finished. By default this file does nothing.
 
